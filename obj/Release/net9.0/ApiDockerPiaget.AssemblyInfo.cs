@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ApiDockerPiaget")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+899d3bda743611c4a61c6d4fc233435c4e866ffe")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f67bff7b76200fcccba78485543eda3032013861")]
 [assembly: System.Reflection.AssemblyProductAttribute("ApiDockerPiaget")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ApiDockerPiaget")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
